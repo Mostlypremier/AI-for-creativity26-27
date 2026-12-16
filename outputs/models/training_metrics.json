@@ -1,0 +1,76 @@
+{
+  "accuracy": {
+    "accuracy": 0.7326666666666667,
+    "balanced_accuracy": 0.6100500451931066,
+    "majority_baseline_accuracy": 0.7073333333333334,
+    "roc_auc": 0.7212197200818413,
+    "classification_report": {
+      "0": {
+        "precision": 0.5798319327731093,
+        "recall": 0.3143507972665148,
+        "f1-score": 0.4076809453471196,
+        "support": 439.0
+      },
+      "1": {
+        "precision": 0.7614896988906498,
+        "recall": 0.9057492931196984,
+        "f1-score": 0.8273783900129144,
+        "support": 1061.0
+      },
+      "accuracy": 0.7326666666666667,
+      "macro avg": {
+        "precision": 0.6706608158318795,
+        "recall": 0.6100500451931066,
+        "f1-score": 0.617529667680017,
+        "support": 1500.0
+      },
+      "weighted avg": {
+        "precision": 0.7083245260069163,
+        "recall": 0.7326666666666667,
+        "f1-score": 0.7045469378740584,
+        "support": 1500.0
+      }
+    }
+  },
+  "fatigue": {
+    "accuracy": 0.874,
+    "balanced_accuracy": 0.875270368486875,
+    "majority_baseline_accuracy": 0.7153333333333334,
+    "roc_auc": 0.9510597571649013,
+    "classification_report": {
+      "0": {
+        "precision": 0.9473684210526315,
+        "recall": 0.8723205964585274,
+        "f1-score": 0.9082969432314411,
+        "support": 1073.0
+      },
+      "1": {
+        "precision": 0.732421875,
+        "recall": 0.8782201405152225,
+        "f1-score": 0.7987220447284346,
+        "support": 427.0
+      },
+      "accuracy": 0.874,
+      "macro avg": {
+        "precision": 0.8398951480263157,
+        "recall": 0.875270368486875,
+        "f1-score": 0.8535094939799378,
+        "support": 1500.0
+      },
+      "weighted avg": {
+        "precision": 0.8861803042763159,
+        "recall": 0.874,
+        "f1-score": 0.877104622124252,
+        "support": 1500.0
+      }
+    }
+  },
+  "data_note": "Holdout metrics are from a synthetic simulation, not real players.",
+  "feature_order": [
+    "reaction_ms",
+    "mouse_jitter_px",
+    "keystroke_latency_ms",
+    "session_minute",
+    "recent_error_rate"
+  ]
+}
